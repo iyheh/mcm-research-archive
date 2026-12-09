@@ -1,13 +1,19 @@
 export const serverStats = {
-  "runtime": "0:257:06:53:52",
-  "points": "2,141,737",
-  "results": "3,282",
+  "runtime": "107:139:11:04:56",
+  "points": "309,934,713",
+  "results": "486,248",
   "history": [
     {
+        "date": "2026-12-09",
+        "runtime_raw": "107:139:11:04:56",
+        "points": 309934713,
+        "results": 486248
+    },
+    {
         "date": "2026-12-08",
-        "runtime_raw": "0:257:06:53:52",
-        "points": 2141737,
-        "results": 3282
+        "runtime_raw": "183:215:12:52:16",
+        "points": 554244672,
+        "results": 865878
     },
     {
         "date": "2026-12-07",
@@ -80,12 +86,6 @@ export const serverStats = {
         "runtime_raw": "4:080:03:42:55",
         "points": 11720783,
         "results": 18596
-    },
-    {
-        "date": "2026-11-25",
-        "runtime_raw": "241:296:17:01:44",
-        "points": 725015889,
-        "results": 1140508
     }
 ]
 };
