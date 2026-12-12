@@ -1,13 +1,31 @@
 export const serverStats = {
-  "runtime": "107:139:11:04:56",
-  "points": "309,934,713",
-  "results": "486,248",
+  "runtime": "111:281:12:50:18",
+  "points": "340,284,343",
+  "results": "536,671",
   "history": [
     {
+        "date": "2026-12-12",
+        "runtime_raw": "111:281:12:50:18",
+        "points": 340284343,
+        "results": 536671
+    },
+    {
+        "date": "2026-12-11",
+        "runtime_raw": "221:281:11:28:16",
+        "points": 673153442,
+        "results": 1059611
+    },
+    {
+        "date": "2026-12-10",
+        "runtime_raw": "217:210:22:36:24",
+        "points": 651951481,
+        "results": 1025804
+    },
+    {
         "date": "2026-12-09",
-        "runtime_raw": "107:139:11:04:56",
-        "points": 309934713,
-        "results": 486248
+        "runtime_raw": "217:242:20:16:08",
+        "points": 618219725,
+        "results": 971206
     },
     {
         "date": "2026-12-08",
@@ -68,24 +86,6 @@ export const serverStats = {
         "runtime_raw": "224:115:13:34:53",
         "points": 659501982,
         "results": 1030641
-    },
-    {
-        "date": "2026-11-28",
-        "runtime_raw": "246:364:23:17:08",
-        "points": 703653044,
-        "results": 1079298
-    },
-    {
-        "date": "2026-11-27",
-        "runtime_raw": "230:309:20:33:56",
-        "points": 700448193,
-        "results": 1063566
-    },
-    {
-        "date": "2026-11-26",
-        "runtime_raw": "4:080:03:42:55",
-        "points": 11720783,
-        "results": 18596
     }
 ]
 };
