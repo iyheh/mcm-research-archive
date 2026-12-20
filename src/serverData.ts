@@ -1,13 +1,13 @@
 export const serverStats = {
-  "runtime": "2:147:03:02:24",
-  "points": "7,244,397",
-  "results": "11,324",
+  "runtime": "160:042:23:17:30",
+  "points": "473,953,484",
+  "results": "744,180",
   "history": [
     {
         "date": "2026-12-20",
-        "runtime_raw": "2:147:03:02:24",
-        "points": 7244397,
-        "results": 11324
+        "runtime_raw": "160:042:23:17:30",
+        "points": 473953484,
+        "results": 744180
     },
     {
         "date": "2026-12-19",
